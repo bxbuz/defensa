@@ -79,3 +79,13 @@ a:hover {
 .icono-red:hover {
     opacity: 0.7;
 }
+
+.envio {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: darkcyan;
+}
+
+
+
+
