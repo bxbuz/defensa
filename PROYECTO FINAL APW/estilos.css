@@ -1,0 +1,81 @@
+body {
+    background-image: url("img/background.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-color: rgba(0,0,0,0.9);
+    background-blend-mode: multiply;
+
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* CENTRAR CONTENIDO */
+h1, h2, h3, p, table, form {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ENLACES */
+a {
+    color: darkcyan;
+    text-decoration: none;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* BOTONES */
+.boton {
+    padding: 15px 40px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* USUARIO / INVITADO */
+.boton.usuario,
+.boton.invitado {
+    background-color: darkcyan;
+    color: white;
+}
+
+.boton.usuario:hover,
+.boton.invitado:hover {
+    background-color: white;
+    color: darkcyan;
+}
+
+/* MENÚ */
+.menu-categorias a {
+    background-color: white;
+    color: darkcyan;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.menu-categorias a:hover {
+    background-color: darkcyan;
+    color: white;
+}
+
+/* ICONOS REDES */
+.icono-red {
+    width: 35px;
+    height: 35px;
+    margin: 0 5px;
+    vertical-align: middle;
+}
+
+.icono-red:hover {
+    opacity: 0.7;
+}

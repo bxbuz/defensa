@@ -1,0 +1,95 @@
+body {
+    background-image: url("img/background.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-color: rgba(0,0,0,0.85);
+    background-blend-mode: multiply;
+
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* FILTROS */
+.filtro {
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 6px;
+    background-color: rgba(255,255,255,0.18);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.filtro:hover {
+    background-color: darkcyan;
+}
+
+/* TARJETAS */
+.tarjeta {
+    width: 280px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    background-color: rgba(255,255,255,0.12);
+}
+
+/* HOVER TARJETA */
+.tarjeta:hover {
+    background-color: rgba(255,255,255,0.22);
+}
+
+/* IMAGEN TARJETA */
+.img-tarjeta {
+    width: 250px;
+    height: 170px;
+    border-radius: 10px;
+}
+
+/* META */
+.meta {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+/* BOTÓN */
+.boton {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: darkcyan;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: white;
+    color: darkcyan;
+}
+
+/* ENLACES */
+a {
+    color: darkcyan;
+    text-decoration: none;
+}
+/* TABLA DE IMÁGENES */
+.tabla-imagenes {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.tabla-imagenes td {
+    border: none;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabla-imagenes img {
+    max-width: 250px;
+    height: auto;
+}

@@ -1,0 +1,64 @@
+body {
+    background-image: url("img/background.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(0,0,0,0.9);
+    background-blend-mode: multiply;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* BOTONES */
+.boton {
+    padding: 15px 40px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    background-color: darkcyan;
+    color: white;
+}
+
+.boton:hover {
+    background-color: white;
+    color: darkcyan;
+}
+
+/* TARJETAS PLANES */
+table td {
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.plan-basico {
+    background-color: #1abc9c;
+}
+
+.plan-intermedio {
+    background-color: #16a085;
+}
+
+.plan-avanzado {
+    background-color: #0e6655;
+}
+
+/* FORMULARIO */
+input, select {
+    padding: 5px;
+    margin: 5px 0;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/* ENLACES */
+a {
+    color: darkcyan;
+    text-decoration: none;
+}
+
